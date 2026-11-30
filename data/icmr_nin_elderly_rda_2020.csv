@@ -1,0 +1,35 @@
+sex,age_group,nutrient_key,value,unit,reference_type,source
+Male,60+,energy_kcal,1700,kcal/day,EAR/EER not RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,fibre_g,32,g/day,AI,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,protein_g,54.0,g/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,calcium_mg,1200,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,iron_mg,19,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,magnesium_mg,440,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,zinc_mg,17,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,iodine_ug,150,µg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,thiamine_mg,1.4,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,riboflavin_mg,2.0,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,niacin_mg,12,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,vitamin_b6_mg,1.9,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,folate_ug,300,µg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,vitamin_b12_ug,2.2,µg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,vitamin_c_mg,80,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,vitamin_a_ug_rae,1000,µg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Male,60+,vitamin_d_iu,800,IU/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,energy_kcal,1500,kcal/day,EAR/EER not RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,fibre_g,25,g/day,AI,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,protein_g,45.7,g/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,calcium_mg,1200,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,iron_mg,19,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,magnesium_mg,370,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,zinc_mg,13.2,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,iodine_ug,150,µg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,thiamine_mg,1.4,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,riboflavin_mg,1.9,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,niacin_mg,9,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,vitamin_b6_mg,1.9,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,folate_ug,200,µg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,vitamin_b12_ug,2.2,µg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,vitamin_c_mg,65,mg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,vitamin_a_ug_rae,840,µg/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/
+Female,60+,vitamin_d_iu,800,IU/day,RDA,ICMR-NIN 2020 elderly summary reproduced in https://pmc.ncbi.nlm.nih.gov/articles/PMC10101356/

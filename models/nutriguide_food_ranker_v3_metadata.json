@@ -1,0 +1,412 @@
+{
+  "model_version": "food-ranker-v3",
+  "algorithm": "HistGradientBoostingRegressor",
+  "training_date_utc": "2026-11-30T18:06:58.194106+00:00",
+  "training_dataset": "NutriGuide_Integrated_Person_Food_100k.xlsx / Person_Food_100k",
+  "training_data_type": "synthetic person-food scenarios; teacher-label regression",
+  "training_samples": 70000,
+  "validation_samples": 15000,
+  "test_samples": 15000,
+  "unique_synthetic_profiles": 10000,
+  "validation_unique_profiles": 1500,
+  "test_unique_profiles": 1500,
+  "food_candidates": 15,
+  "target_definition": "Unweighted mean of available, capped (0-100%) per-100 g contributions for protein EAR, fibre AI, calcium EAR, iron EAR and vitamin C EAR; at least 3 supported components required.",
+  "target_provenance": "Reconstructed from raw synthetic profile requirements and IFCT food values; checked against Candidate_Nutrient_Density_Index.",
+  "target_limitations": "Synthetic nutrition-density teacher score, not observed user preference, adherence, health outcome, or clinical label.",
+  "feature_list": [
+    "age_years",
+    "bmi",
+    "energy_requirement_kcal",
+    "protein_ear_g",
+    "fibre_ai_g",
+    "calcium_ear_mg",
+    "iron_ear_mg",
+    "vitamin_c_ear_mg",
+    "food_energy_kcal_100g",
+    "food_protein_g_100g",
+    "food_carbohydrate_g_100g",
+    "food_fat_g_100g",
+    "food_fibre_g_100g",
+    "food_calcium_mg_100g",
+    "food_iron_mg_100g",
+    "food_folate_ug_100g",
+    "food_vitamin_c_mg_100g",
+    "food_sodium_mg_100g",
+    "food_potassium_mg_100g",
+    "food_phosphorus_mg_100g",
+    "food_vitamin_d2_ug_100g",
+    "protein_ear_contribution_pct",
+    "fibre_ai_contribution_pct",
+    "calcium_ear_contribution_pct",
+    "iron_ear_contribution_pct",
+    "vitamin_c_ear_contribution_pct",
+    "food_nutrient_completeness",
+    "sex",
+    "activity_level",
+    "diet_preference",
+    "weight_goal",
+    "food_group",
+    "food_state"
+  ],
+  "excluded_fields": [
+    "Person_ID",
+    "Scenario_ID",
+    "Food_Code",
+    "Food_Name",
+    "Candidate_Rank",
+    "Candidate_Nutrient_Density_Index",
+    "coverage percentage columns",
+    "score count/text/status columns"
+  ],
+  "split": {
+    "method": "two-stage GroupShuffleSplit grouped by Person_ID",
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15,
+    "seed": 42,
+    "profile_overlap": false
+  },
+  "validation_metrics": {
+    "ExtraTreesRegressor": {
+      "mae": 0.0029608085933350487,
+      "rmse": 0.021364089112407645,
+      "r2": 0.9999931070020887,
+      "ndcg_at_5": 0.9999994338760868,
+      "ndcg_at_10": 0.9999995955770364,
+      "mrr_of_top_teacher_candidate": 0.9966666666666667,
+      "top_5_jaccard": 0.9997777777777777,
+      "unique_profiles": 1500,
+      "fit_seconds": 4.247
+    },
+    "HistGradientBoostingRegressor": {
+      "mae": 0.08442583995433933,
+      "rmse": 0.11374736374947371,
+      "r2": 0.9998046011220776,
+      "ndcg_at_5": 0.9999834237214809,
+      "ndcg_at_10": 0.9999906059934215,
+      "mrr_of_top_teacher_candidate": 0.955,
+      "top_5_jaccard": 0.9906666666666667,
+      "unique_profiles": 1500,
+      "fit_seconds": 1.566
+    },
+    "TrainingMeanBaseline": {
+      "mae": 6.856137480190476,
+      "rmse": 8.137646467024934,
+      "r2": -8.525007899784498e-05,
+      "ndcg_at_5": 0.8708958058076852,
+      "ndcg_at_10": 0.9465194440794943,
+      "mrr_of_top_teacher_candidate": 0.2947975044091711,
+      "top_5_jaccard": 0.34287301587301583,
+      "unique_profiles": 1500
+    },
+    "TransparentTeacherRule": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "r2": 1.0,
+      "ndcg_at_5": 1.0,
+      "ndcg_at_10": 1.0,
+      "mrr_of_top_teacher_candidate": 1.0,
+      "top_5_jaccard": 1.0,
+      "unique_profiles": 1500
+    }
+  },
+  "test_metrics": {
+    "HistGradientBoostingRegressor": {
+      "mae": 0.0877857280324494,
+      "rmse": 0.13100960449776214,
+      "r2": 0.9997436179902132,
+      "ndcg_at_5": 0.9999789938547816,
+      "ndcg_at_10": 0.9999886357694072,
+      "mrr_of_top_teacher_candidate": 0.952,
+      "top_5_jaccard": 0.9924444444444445,
+      "unique_profiles": 1500
+    },
+    "TrainingMeanBaseline": {
+      "mae": 6.852019174666666,
+      "rmse": 8.18311113092986,
+      "r2": -0.0002721447118581022,
+      "ndcg_at_5": 0.8716032125026446,
+      "ndcg_at_10": 0.9463272764883865,
+      "mrr_of_top_teacher_candidate": 0.29588360670194,
+      "top_5_jaccard": 0.3504285714285714,
+      "unique_profiles": 1500
+    },
+    "TransparentTeacherRule": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "r2": 1.0,
+      "ndcg_at_5": 1.0,
+      "ndcg_at_10": 1.0,
+      "mrr_of_top_teacher_candidate": 1.0,
+      "top_5_jaccard": 1.0,
+      "unique_profiles": 1500
+    }
+  },
+  "selection_criterion": "Highest validation NDCG@10; models within 0.00002 NDCG@10 of the best are treated as tied, then lowest fit time is preferred (RMSE tie-break). Test used once after selection.",
+  "feature_importance_method": "Permutation importance on a 1,200-row validation sample; negative MAE score.",
+  "feature_importance": [
+    {
+      "feature": "food_fat_g_100g",
+      "mean_mae_increase": 6.310906490051597,
+      "std_mae_increase": 0.059677642049005275
+    },
+    {
+      "feature": "energy_requirement_kcal",
+      "mean_mae_increase": 2.043020689687283,
+      "std_mae_increase": 0.00891224488365161
+    },
+    {
+      "feature": "fibre_ai_contribution_pct",
+      "mean_mae_increase": 1.0441743793071656,
+      "std_mae_increase": 0.052313870897303105
+    },
+    {
+      "feature": "food_energy_kcal_100g",
+      "mean_mae_increase": 0.5888430707710837,
+      "std_mae_increase": 0.02009428202843183
+    },
+    {
+      "feature": "protein_ear_contribution_pct",
+      "mean_mae_increase": 0.5776072360247888,
+      "std_mae_increase": 0.006737534159438119
+    },
+    {
+      "feature": "protein_ear_g",
+      "mean_mae_increase": 0.5538838558605024,
+      "std_mae_increase": 0.02767814376324168
+    },
+    {
+      "feature": "iron_ear_contribution_pct",
+      "mean_mae_increase": 0.3144273477841265,
+      "std_mae_increase": 0.017935878838237274
+    },
+    {
+      "feature": "food_folate_ug_100g",
+      "mean_mae_increase": 0.21557591712091098,
+      "std_mae_increase": 0.005465168864744213
+    },
+    {
+      "feature": "iron_ear_mg",
+      "mean_mae_increase": 0.20199522525278105,
+      "std_mae_increase": 0.006251962704449304
+    },
+    {
+      "feature": "food_protein_g_100g",
+      "mean_mae_increase": 0.17960140458049553,
+      "std_mae_increase": 0.003040545589430982
+    },
+    {
+      "feature": "fibre_ai_g",
+      "mean_mae_increase": 0.14524690573429042,
+      "std_mae_increase": 0.004895648576290795
+    },
+    {
+      "feature": "activity_level",
+      "mean_mae_increase": 0.08169061235103028,
+      "std_mae_increase": 0.0004357382884099398
+    },
+    {
+      "feature": "food_carbohydrate_g_100g",
+      "mean_mae_increase": 0.08001682214678608,
+      "std_mae_increase": 0.002638181639087883
+    },
+    {
+      "feature": "food_iron_mg_100g",
+      "mean_mae_increase": 0.06711375591080655,
+      "std_mae_increase": 0.00015595945767926667
+    },
+    {
+      "feature": "food_calcium_mg_100g",
+      "mean_mae_increase": 0.06566407973968769,
+      "std_mae_increase": 0.000657226342782799
+    },
+    {
+      "feature": "food_potassium_mg_100g",
+      "mean_mae_increase": 0.048383594825083726,
+      "std_mae_increase": 0.0010234721469104119
+    },
+    {
+      "feature": "vitamin_c_ear_mg",
+      "mean_mae_increase": 0.03969225380221621,
+      "std_mae_increase": 0.0008235341784754158
+    },
+    {
+      "feature": "food_sodium_mg_100g",
+      "mean_mae_increase": 0.034987091773238055,
+      "std_mae_increase": 0.0004095647789137541
+    },
+    {
+      "feature": "food_phosphorus_mg_100g",
+      "mean_mae_increase": 0.031086494536787836,
+      "std_mae_increase": 0.0010436155947827555
+    },
+    {
+      "feature": "food_fibre_g_100g",
+      "mean_mae_increase": 0.02891825439921706,
+      "std_mae_increase": 0.001509773509734809
+    },
+    {
+      "feature": "food_vitamin_d2_ug_100g",
+      "mean_mae_increase": 0.027127927936051857,
+      "std_mae_increase": 0.0025848227665847684
+    },
+    {
+      "feature": "bmi",
+      "mean_mae_increase": 0.004389664474634784,
+      "std_mae_increase": 0.0008148324683170324
+    },
+    {
+      "feature": "food_vitamin_c_mg_100g",
+      "mean_mae_increase": 0.002744850842500382,
+      "std_mae_increase": 0.0001314155933144906
+    },
+    {
+      "feature": "age_years",
+      "mean_mae_increase": 6.674924036859098e-05,
+      "std_mae_increase": 3.588111570991537e-05
+    },
+    {
+      "feature": "food_group",
+      "mean_mae_increase": 3.362385638296106e-05,
+      "std_mae_increase": 1.0407300685577603e-05
+    },
+    {
+      "feature": "diet_preference",
+      "mean_mae_increase": 3.066631933115738e-05,
+      "std_mae_increase": 8.677764401433807e-05
+    },
+    {
+      "feature": "calcium_ear_mg",
+      "mean_mae_increase": 0.0,
+      "std_mae_increase": 0.0
+    },
+    {
+      "feature": "calcium_ear_contribution_pct",
+      "mean_mae_increase": 0.0,
+      "std_mae_increase": 0.0
+    },
+    {
+      "feature": "sex",
+      "mean_mae_increase": 0.0,
+      "std_mae_increase": 0.0
+    },
+    {
+      "feature": "food_nutrient_completeness",
+      "mean_mae_increase": 0.0,
+      "std_mae_increase": 0.0
+    },
+    {
+      "feature": "vitamin_c_ear_contribution_pct",
+      "mean_mae_increase": 0.0,
+      "std_mae_increase": 0.0
+    },
+    {
+      "feature": "weight_goal",
+      "mean_mae_increase": 0.0,
+      "std_mae_increase": 0.0
+    },
+    {
+      "feature": "food_state",
+      "mean_mae_increase": 0.0,
+      "std_mae_increase": 0.0
+    }
+  ],
+  "evaluation_report_csv": "reports/ml/food_ranker_evaluation_v3.csv",
+  "evaluation_plot": "reports/ml/food_ranker_evaluation_v3.png",
+  "teacher_score_audit": {
+    "workbook": "C:\\Users\\IMAN ADHIKARY\\Downloads\\NutriGuide_India_Project\\indian_nutrition_ai\\data\\original\\NutriGuide_Integrated_Person_Food_100k.xlsx",
+    "sheet": "Person_Food_100k",
+    "input_rows": 100000,
+    "eligible_rows": 100000,
+    "excluded_for_fewer_than_three_supported_components": 0,
+    "unique_synthetic_profiles": 10000,
+    "candidate_count": 15,
+    "source_score_match_within_0_02": 1.0,
+    "source_score_max_absolute_difference": 0.010000000000005116,
+    "scored_component_count_distribution": {
+      "4": 93431,
+      "5": 6569
+    },
+    "teacher_score_min": 48.17,
+    "teacher_score_max": 89.64,
+    "teacher_score_mean": 65.20910380000001,
+    "unique_food_codes_are_excluded_from_features": true,
+    "profile_identifiers_are_grouping_only": true,
+    "feature_columns": [
+      "age_years",
+      "bmi",
+      "energy_requirement_kcal",
+      "protein_ear_g",
+      "fibre_ai_g",
+      "calcium_ear_mg",
+      "iron_ear_mg",
+      "vitamin_c_ear_mg",
+      "food_energy_kcal_100g",
+      "food_protein_g_100g",
+      "food_carbohydrate_g_100g",
+      "food_fat_g_100g",
+      "food_fibre_g_100g",
+      "food_calcium_mg_100g",
+      "food_iron_mg_100g",
+      "food_folate_ug_100g",
+      "food_vitamin_c_mg_100g",
+      "food_sodium_mg_100g",
+      "food_potassium_mg_100g",
+      "food_phosphorus_mg_100g",
+      "food_vitamin_d2_ug_100g",
+      "protein_ear_contribution_pct",
+      "fibre_ai_contribution_pct",
+      "calcium_ear_contribution_pct",
+      "iron_ear_contribution_pct",
+      "vitamin_c_ear_contribution_pct",
+      "food_nutrient_completeness",
+      "sex",
+      "activity_level",
+      "diet_preference",
+      "weight_goal",
+      "food_group",
+      "food_state"
+    ],
+    "categorical_features": [
+      "sex",
+      "activity_level",
+      "diet_preference",
+      "weight_goal",
+      "food_group",
+      "food_state"
+    ],
+    "numeric_features": [
+      "age_years",
+      "bmi",
+      "energy_requirement_kcal",
+      "protein_ear_g",
+      "fibre_ai_g",
+      "calcium_ear_mg",
+      "iron_ear_mg",
+      "vitamin_c_ear_mg",
+      "food_energy_kcal_100g",
+      "food_protein_g_100g",
+      "food_carbohydrate_g_100g",
+      "food_fat_g_100g",
+      "food_fibre_g_100g",
+      "food_calcium_mg_100g",
+      "food_iron_mg_100g",
+      "food_folate_ug_100g",
+      "food_vitamin_c_mg_100g",
+      "food_sodium_mg_100g",
+      "food_potassium_mg_100g",
+      "food_phosphorus_mg_100g",
+      "food_vitamin_d2_ug_100g",
+      "protein_ear_contribution_pct",
+      "fibre_ai_contribution_pct",
+      "calcium_ear_contribution_pct",
+      "iron_ear_contribution_pct",
+      "vitamin_c_ear_contribution_pct",
+      "food_nutrient_completeness"
+    ],
+    "row_order": "Deterministically shuffled before splitting and ranking evaluation"
+  },
+  "not_clinically_validated": true,
+  "real_user_preference_model_trained": false
+}

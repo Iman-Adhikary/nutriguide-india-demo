@@ -1,0 +1,7 @@
+sex,activity,protein_g,fibre_g_AI,calcium_mg,magnesium_mg,iron_mg,zinc_mg,iodine_ug,thiamine_mg,riboflavin_mg,niacin_mg,vitamin_b6_mg,folate_ug,vitamin_b12_ug,vitamin_c_mg,vitamin_a_ug_rae,vitamin_d_IU,vitamin_e_mg_AI,vitamin_k_ug_AI,source
+Male,Sedentary,54,30,1000,440,19,17,140,1.4,2.0,14,1.9,300,2.2,80,1000,600,7.5,55,ICMR-NIN 2020 RDA summary reproduced in FSSAI direction 2021/2022
+Male,Moderate,54,40,1000,440,19,17,140,1.8,2.5,18,2.4,300,2.2,80,1000,600,7.5,55,ICMR-NIN 2020 RDA summary reproduced in FSSAI direction 2021/2022
+Male,Heavy,54,50,1000,440,19,17,140,2.3,3.2,23,3.1,300,2.2,80,1000,600,7.5,55,ICMR-NIN 2020 RDA summary reproduced in FSSAI direction 2021/2022
+Female,Sedentary,46,25,1000,370,29,13.2,140,1.4,1.9,11,1.9,220,2.2,65,840,600,7.5,55,ICMR-NIN 2020 RDA summary reproduced in FSSAI direction 2021/2022
+Female,Moderate,46,30,1000,370,29,13.2,140,1.7,2.4,14,1.9,220,2.2,65,840,600,7.5,55,ICMR-NIN 2020 RDA summary reproduced in FSSAI direction 2021/2022
+Female,Heavy,46,40,1000,370,29,13.2,140,2.2,3.1,18,2.4,220,2.2,65,840,600,7.5,55,ICMR-NIN 2020 RDA summary reproduced in FSSAI direction 2021/2022

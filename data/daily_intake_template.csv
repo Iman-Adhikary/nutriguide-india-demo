@@ -1,0 +1,2 @@
+record_id,person_id,date,meal,food_name,quantity_g,food_state,notes
+1,P001,2026-01-01,Breakfast,Enter food name,100,as_consumed,
